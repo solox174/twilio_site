@@ -15,16 +15,16 @@ The business name is already set to **Fasthold Inc.**, matching the IRS record; 
 
 | Placeholder | Example |
 |---|---|
-| `{{EMAIL}}` | The same email you put in the Twilio form |
-| `{{TOLL_FREE_NUMBER}}` | (888) 555-0123 |
+| `admin@fasthold.com` | The same email you put in the Twilio form |
+| `+18776655408` | (888) 555-0123 |
 | `{{EFFECTIVE_DATE}}` | December 1, 2026 |
 
 Replace them all at once from this folder (GNU sed; on macOS use `sed -i ''`):
 
 ```sh
 sed -i \
-  -e 's/{{EMAIL}}/you@example.com/g' \
-  -e 's/{{TOLL_FREE_NUMBER}}/(888) 555-0123/g' \
+  -e 's/admin@fasthold.com/you@example.com/g' \
+  -e 's/+18776655408/(888) 555-0123/g' \
   -e 's/{{EFFECTIVE_DATE}}/December 1, 2026/g' \
   *.html
 grep -n '{{' *.html   # should print nothing
