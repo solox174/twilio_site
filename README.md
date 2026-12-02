@@ -17,7 +17,7 @@ The business name is already set to **Fasthold Inc.**, matching the IRS record; 
 |---|---|
 | `admin@fasthold.com` | The same email you put in the Twilio form |
 | `+18776655408` | (888) 555-0123 |
-| `{{EFFECTIVE_DATE}}` | December 1, 2026 |
+| `12/02/2026` | December 1, 2026 |
 
 Replace them all at once from this folder (GNU sed; on macOS use `sed -i ''`):
 
@@ -25,7 +25,7 @@ Replace them all at once from this folder (GNU sed; on macOS use `sed -i ''`):
 sed -i \
   -e 's/admin@fasthold.com/you@example.com/g' \
   -e 's/+18776655408/(888) 555-0123/g' \
-  -e 's/{{EFFECTIVE_DATE}}/December 1, 2026/g' \
+  -e 's/12/02/2026/December 1, 2026/g' \
   *.html
 grep -n '{{' *.html   # should print nothing
 ```
@@ -40,6 +40,6 @@ Push to a GitHub repo, then either:
 ## Twilio form tips
 
 - Use the same name and email on the site as in the submission. The email can be a spare address that forwards to your real inbox.
-- For the opt-in description, say: the only recipient is the account owner's own mobile number, entered by the owner into the script config; no public sign-up.
-- Sample message: `Reminder: Dentist appointment today at 2:30 PM. Reply STOP to opt out, HELP for help.`
+- For the opt-in description, say: the only recipient is the account owner's own mobile number, entered by the owner via the opt-in form at `/#sms-opt-in` (unchecked consent box + disclosure); no public sign-up. Use `https://<your-site>/#sms-opt-in` (or a screenshot of it) as the Proof of Opt-In URL.
+- Sample message: `EVENTS: - 9:00am [Work]: Team call - 10:30am [Medical]: Dental cleaning - 6:00pm [Personal]: Dinner with family TASKS: - Renew car registration. Reply STOP to opt out, HELP for help.` (in the real text each event is on its own line)
 - Make sure your script's messages include the "Reply STOP to opt out" text, to match the sample.

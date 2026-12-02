@@ -23,22 +23,35 @@
   <main>
     <img class="hero-logo" src="logo.svg" alt="Fasthold Inc. logo" width="180" height="169">
     <h1>Calendar Reminder Notifications</h1>
-    <p class="lede">An automated text message service that sends reminders of upcoming calendar events. It is operated by Fasthold Inc.</p>
+    <p class="lede">An automated text message service that sends one daily summary of the day's calendar schedule and tasks. It is operated by Fasthold Inc.</p>
 
     <h2>What this service does</h2>
-    <p>A scheduled script reads upcoming events from the company owner's own Google Calendar and sends a short reminder text message for each event through Twilio from the toll-free number +18776655408. A typical message looks like this:</p>
+    <p>Once each morning, a scheduled script reads the day's events from the company owner's own Google Calendar and any due Google Tasks, and sends a single summary text message through Twilio from the toll-free number +18776655408. A typical message looks like this:</p>
     <div class="card">
-      <p style="margin:0"><strong>Reminder:</strong> Dentist appointment today at 2:30 PM. Reply STOP to opt out, HELP for help.</p>
+      <p style="margin:0">EVENTS:<br>- 9:00am [Work]: Team call<br>- 10:30am [Medical]: Dental cleaning<br>- 6:00pm [Personal]: Dinner with family<br><br>TASKS:<br>- Renew car registration<br><br>Reply STOP to opt out, HELP for help.</p>
     </div>
 
     <h2>Who receives messages</h2>
     <p>This is an internal notification service. Messages are sent <strong>only to the company owner's own mobile phone number</strong>. There is no public sign-up, and the service does not send messages to customers, the public, or any third party. It sends no marketing or promotional content.</p>
 
     <h2>How consent (opt-in) is obtained</h2>
-    <p>The only recipient is the owner of Fasthold Inc., who controls both the toll-free number and the receiving mobile number. The owner opted in by entering their own mobile number into the script's configuration and agreeing to these <a href="terms.html">Terms &amp; Conditions</a> and this <a href="privacy.html">Privacy Policy</a>. No other phone numbers are collected or messaged.</p>
+    <p>The only recipient is the owner of Fasthold Inc., who controls both the toll-free number and the receiving mobile number. The owner opts in using the form below: entering their own mobile number, checking the consent box (which is unchecked by default), and agreeing to these <a href="terms.html">Terms &amp; Conditions</a> and this <a href="privacy.html">Privacy Policy</a>. No other phone numbers are collected or messaged.</p>
+
+    <form class="card optin" id="sms-opt-in" onsubmit="event.preventDefault(); this.querySelector('.optin-done').hidden = false;">
+      <h3>SMS Opt-In: Calendar Reminders</h3>
+      <label for="optin-phone">Mobile phone number</label>
+      <input id="optin-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(555) 555-0123" required>
+      <label class="optin-check">
+        <input type="checkbox" name="sms_consent" required>
+        <span>I agree to receive automated daily schedule and task reminder SMS messages from Fasthold Inc. at the mobile number provided. Message frequency: 1 message per day. Message and data rates may apply. Reply <span class="kw">STOP</span> to unsubscribe or <span class="kw">HELP</span> for help. Consent is not a condition of any purchase. See our <a href="terms.html">Terms &amp; Conditions</a> and <a href="privacy.html">Privacy Policy</a>.</span>
+      </label>
+      <button type="submit">Subscribe to SMS reminders</button>
+      <p class="optin-note">This is a private service. Only pre-approved mobile numbers can be enrolled; numbers that have not been pre-approved will not receive messages. Mobile numbers and SMS opt-in data are never sold or shared with third parties for marketing purposes.</p>
+      <p class="optin-done" role="status" hidden>Thanks! Your consent has been recorded. Reply STOP to any message to opt out.</p>
+    </form>
 
     <div class="callout">
-      <p><strong>Message frequency varies</strong> with the number of calendar events, typically 0–10 messages per day. Message and data rates may apply. Reply <span class="kw">STOP</span> to opt out or <span class="kw">HELP</span> for help.</p>
+      <p><strong>Message frequency: 1 message per day</strong> (none on days with nothing scheduled). Message and data rates may apply. Reply <span class="kw">STOP</span> to opt out or <span class="kw">HELP</span> for help.</p>
     </div>
 
     <h2>Contact</h2>
