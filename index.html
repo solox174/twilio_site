@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fasthold Inc. – Calendar Reminder Notifications</title>
+  <meta name="description" content="Personal calendar reminder text messages operated by Fasthold Inc.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="brand" href="index.html"><img src="favicon.svg" alt="" width="36" height="36">Fasthold Inc. <span>· Calendar Reminders</span></a>
+      <nav>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <img class="hero-logo" src="logo.svg" alt="Fasthold Inc. logo" width="180" height="169">
+    <h1>Calendar Reminder Notifications</h1>
+    <p class="lede">An automated text message service that sends reminders of upcoming calendar events. It is operated by Fasthold Inc.</p>
+
+    <h2>What this service does</h2>
+    <p>A scheduled script reads upcoming events from the company owner's own Google Calendar and sends a short reminder text message for each event through Twilio from the toll-free number {{TOLL_FREE_NUMBER}}. A typical message looks like this:</p>
+    <div class="card">
+      <p style="margin:0"><strong>Reminder:</strong> Dentist appointment today at 2:30 PM. Reply STOP to opt out, HELP for help.</p>
+    </div>
+
+    <h2>Who receives messages</h2>
+    <p>This is an internal notification service. Messages are sent <strong>only to the company owner's own mobile phone number</strong>. There is no public sign-up, and the service does not send messages to customers, the public, or any third party. It sends no marketing or promotional content.</p>
+
+    <h2>How consent (opt-in) is obtained</h2>
+    <p>The only recipient is the owner of Fasthold Inc., who controls both the toll-free number and the receiving mobile number. The owner opted in by entering their own mobile number into the script's configuration and agreeing to these <a href="terms.html">Terms &amp; Conditions</a> and this <a href="privacy.html">Privacy Policy</a>. No other phone numbers are collected or messaged.</p>
+
+    <div class="callout">
+      <p><strong>Message frequency varies</strong> with the number of calendar events, typically 0–10 messages per day. Message and data rates may apply. Reply <span class="kw">STOP</span> to opt out or <span class="kw">HELP</span> for help.</p>
+    </div>
+
+    <h2>Contact</h2>
+    <div class="card">
+      <dl>
+        <dt>Operator</dt>
+        <dd>Fasthold Inc.</dd>
+        <dt>Location</dt>
+        <dd>Quakertown, Pennsylvania</dd>
+        <dt>Email</dt>
+        <dd><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></dd>
+        <dt>Messaging number</dt>
+        <dd>{{TOLL_FREE_NUMBER}}</dd>
+      </dl>
+    </div>
+  </main>
+
+  <footer>
+    <div class="bar">
+      <span>&copy; 2026 Fasthold Inc.</span>
+      <span>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
