@@ -21,33 +21,49 @@
 
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective date: 12/02/2026</p>
+    <p class="updated">Effective date: 12/11/2026</p>
 
     <p>This Privacy Policy explains how Fasthold Inc. ("we", "us", "the Company") handles information in connection with the Calendar Reminder Notifications text message service (the "Service").</p>
 
     <h2>Information collected</h2>
-    <p>The Service handles only:</p>
+    <p>The Service collects only what subscribers send to it by text message:</p>
     <ul>
-      <li>The company owner's own mobile phone number, used as the sole destination for the daily summary message.</li>
-      <li>Event titles and times from the company owner's own Google Calendar, and titles of due tasks from the owner's Google Tasks, used to compose the daily summary message.</li>
-      <li>Standard message delivery records (such as timestamps and delivery status) kept by the messaging provider, Twilio.</li>
+      <li><strong>Mobile phone number and name</strong>, given when a person texts "subscribe" with their name.</li>
+      <li><strong>Calendar and to-do items</strong>: the appointments, tasks and preferred daily message time that a subscriber texts in.</li>
+      <li><strong>Group membership</strong>: which groups a subscriber has asked to join or belongs to, and the events a group's leader adds.</li>
+      <li><strong>Message records</strong>: the date, direction and length of messages sent and received, used to operate the Service and track its costs. The text of incoming messages is kept briefly to prevent duplicates and repeated automatic replies.</li>
     </ul>
-    <p>The Service does not collect personal information from the public. It has no sign-up form, no user accounts, and this website uses no cookies, analytics, or tracking.</p>
+    <p>This website does not store anything. The opt-in form shows the terms you agree to; your sign-up itself happens by text message. The site has no accounts and uses no cookies, analytics or tracking.</p>
 
     <h2>How information is used</h2>
-    <p>Information is used only to send the daily calendar summary text message to the company owner and to respond to <span class="kw">STOP</span> and <span class="kw">HELP</span> requests. It is never used for marketing or advertising.</p>
+    <p>Information is used only to send each subscriber their own daily message, to respond to messages they send, to show group events to that group's members, and to respond to <span class="kw">STOP</span> and <span class="kw">HELP</span> requests. It is never used for marketing or advertising.</p>
+
+    <h2>Who can see your information</h2>
+    <ul>
+      <li><strong>Your own calendar and to-do items</strong> are visible only to you and to the Company, as operator of the Service.</li>
+      <li><strong>When you ask to join a group</strong>, your name and phone number are shown to that group's leader so they can approve your request. Group leaders see members' names; members never see each other's phone numbers.</li>
+      <li><strong>Group events</strong> are shown to all members of that group.</li>
+    </ul>
 
     <h2>SMS consent and mobile information</h2>
     <div class="callout">
       <p><strong>No mobile information will be shared with third parties or affiliates for marketing or promotional purposes.</strong> All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties.</p>
     </div>
-    <p>Mobile phone numbers and SMS opt-in data are not sold, rented, or shared with anyone. The only service provider involved is Twilio, which transmits the messages on the Company's behalf and processes data only as needed to deliver them.</p>
+    <p>Mobile phone numbers and SMS opt-in data are not sold, rented, or shared with anyone. The only service providers involved are Twilio, which transmits the messages, and Cloudflare, which hosts the Service and its database. Both process data only as needed to provide the Service on the Company's behalf.</p>
 
     <h2>Opting out</h2>
     <p>Reply <span class="kw">STOP</span> to any message to stop receiving messages. You will receive one confirmation message, and no further messages will be sent unless you opt in again by replying <span class="kw">START</span>. Reply <span class="kw">HELP</span> for help, or email <a href="mailto:admin@fasthold.com">admin@fasthold.com</a>.</p>
 
-    <h2>Data security and retention</h2>
-    <p>Credentials for the Service are stored in the Company's private Google account and Twilio account and are protected by those providers' security controls. The Service does not maintain its own database. Message delivery logs are kept by Twilio under its own retention policy.</p>
+    <h2>Data retention and deletion</h2>
+    <ul>
+      <li>Completed, deleted and past items are removed automatically about 90 days later.</li>
+      <li>The text of incoming messages is removed after about 3 days.</li>
+      <li>Message records (dates and lengths, not content) are removed after about 13 months.</li>
+    </ul>
+    <p>To have your information deleted entirely, email <a href="mailto:admin@fasthold.com">admin@fasthold.com</a> from any address, giving your phone number. Message delivery logs are also kept by Twilio under its own retention policy.</p>
+
+    <h2>Data security</h2>
+    <p>The Service's database is hosted by Cloudflare and is accessible only to the Company. Credentials are stored as encrypted secrets with Cloudflare and Twilio and are protected by those providers' security controls. Every incoming message is checked to confirm it came from Twilio.</p>
 
     <h2>Children</h2>
     <p>The Service is not directed to children under 13 and does not knowingly collect information from them.</p>

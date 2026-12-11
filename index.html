@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fasthold Inc. – Calendar Reminder Notifications</title>
-  <meta name="description" content="Personal calendar reminder text messages operated by Fasthold Inc.">
+  <meta name="description" content="A text-message calendar and reminder service for people without smartphones, operated by Fasthold Inc.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -23,19 +23,26 @@
   <main>
     <img class="hero-logo" src="logo.svg" alt="Fasthold Inc. logo" width="180" height="169">
     <h1>Calendar Reminder Notifications</h1>
-    <p class="lede">An automated text message service that sends one daily summary of the day's calendar schedule and tasks. It is operated by Fasthold Inc.</p>
+    <p class="lede">A calendar and to-do list that works entirely by text message, for people who use basic phones instead of smartphones. It is operated by Fasthold Inc.</p>
 
     <h2>What this service does</h2>
-    <p>Once each morning, a scheduled script reads the day's events from the company owner's own Google Calendar and any due Google Tasks, and sends a single summary text message through Twilio from the toll-free number +18776655408. A typical message looks like this:</p>
+    <p>Each subscriber gets one text message a day, at a time they choose, listing that day's appointments and to-do items. On Mondays it lists the week ahead. Subscribers keep their own list by texting short messages to +18776655408, such as <span class="kw">dentist fri 2pm</span> to add an appointment or <span class="kw">d3</span> to delete item #3, and they get a short reply confirming the change. A typical daily message looks like this:</p>
     <div class="card">
-      <p style="margin:0">EVENTS:<br>- 9:00am [Work]: Team call<br>- 10:30am [Medical]: Dental cleaning<br>- 6:00pm [Personal]: Dinner with family<br><br>TASKS:<br>- Renew car registration<br><br>Reply STOP to opt out, HELP for help.</p>
+      <p style="margin:0">Thu Dec 10<br>9:30am Church (HIGHLAND 1)<br>#3 2pm Dentist<br>TASKS:<br>#2 Buy thread<br><br>d# delete, c# done</p>
     </div>
+    <p>Subscribers can also join a group, such as a church congregation. The group's leader adds shared events, like Sunday services, and those appear in each member's daily message.</p>
+    <p>The service sends no marketing or promotional content and no links.</p>
 
     <h2>Who receives messages</h2>
-    <p>This is an internal notification service. Messages are sent <strong>only to the company owner's own mobile phone number</strong>. There is no public sign-up, and the service does not send messages to customers, the public, or any third party. It sends no marketing or promotional content.</p>
+    <p>Only people who sign up themselves by text <strong>and</strong> are personally approved by Fasthold Inc. Most subscribers are members of a church community who use flip phones. There is no advertising, and phone numbers are never bought, rented or collected from other sources.</p>
 
-    <h2>How consent (opt-in) is obtained</h2>
-    <p>The only recipient is the owner of Fasthold Inc., who controls both the toll-free number and the receiving mobile number. The owner opts in using the form below: entering their own mobile number, checking the consent box (which is unchecked by default), and agreeing to these <a href="terms.html">Terms &amp; Conditions</a> and this <a href="privacy.html">Privacy Policy</a>. No other phone numbers are collected or messaged.</p>
+    <h2>How to sign up (opt-in)</h2>
+    <ol>
+      <li>The person agrees to the terms below, either with this form (the consent box is unchecked by default) or from the same disclosure in a printed guide provided by Fasthold Inc.</li>
+      <li>The person texts <span class="kw">subscribe</span> followed by their name to +18776655408.</li>
+      <li>Fasthold Inc. reviews the request and approves it by hand. <strong>Signing up alone does not start any messages.</strong> Requests that are not approved get no messages at all.</li>
+      <li>Once approved, the person receives one welcome message confirming the service, how often messages come, and how to get help or stop.</li>
+    </ol>
 
     <form class="card optin" id="sms-opt-in" onsubmit="event.preventDefault(); this.querySelector('.optin-done').hidden = false;">
       <h3>SMS Opt-In: Calendar Reminders</h3>
@@ -43,16 +50,31 @@
       <input id="optin-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(555) 555-0123" required>
       <label class="optin-check">
         <input type="checkbox" name="sms_consent" required>
-        <span>I agree to receive automated daily schedule and task reminder SMS messages from Fasthold Inc. at the mobile number provided. Message frequency: 1 message per day. Message and data rates may apply. Reply <span class="kw">STOP</span> to unsubscribe or <span class="kw">HELP</span> for help. Consent is not a condition of any purchase. See our <a href="terms.html">Terms &amp; Conditions</a> and <a href="privacy.html">Privacy Policy</a>.</span>
+        <span>I agree to receive automated calendar and to-do reminder SMS messages from Fasthold Inc. at the mobile number provided. Message frequency: up to 1 scheduled message per day, plus replies to messages I send. Message and data rates may apply. Reply <span class="kw">STOP</span> to unsubscribe or <span class="kw">HELP</span> for help. Consent is not a condition of any purchase. See our <a href="terms.html">Terms &amp; Conditions</a> and <a href="privacy.html">Privacy Policy</a>.</span>
       </label>
       <button type="submit">Subscribe to SMS reminders</button>
-      <p class="optin-note">This is a private service. Only pre-approved mobile numbers can be enrolled; numbers that have not been pre-approved will not receive messages. Mobile numbers and SMS opt-in data are never sold or shared with third parties for marketing purposes.</p>
-      <p class="optin-done" role="status" hidden>Thanks! Your consent has been recorded. Reply STOP to any message to opt out.</p>
+      <p class="optin-note">This is a private service. Messages start only after Fasthold Inc. approves the request; numbers that are not approved will not receive messages. Mobile numbers and SMS opt-in data are never sold or shared with third parties for marketing purposes.</p>
+      <p class="optin-done" role="status" hidden>Thanks! To finish signing up, text "subscribe" and your name to +18776655408 from this phone. You'll get a welcome message once your request is approved. Reply STOP to any message to opt out.</p>
     </form>
 
-    <div class="callout">
-      <p><strong>Message frequency: 1 message per day</strong> (none on days with nothing scheduled). Message and data rates may apply. Reply <span class="kw">STOP</span> to opt out or <span class="kw">HELP</span> for help.</p>
+    <p>Example of the sign-up by text:</p>
+    <div class="card sms" aria-label="Example sign-up conversation">
+      <p class="sms-out">subscribe Mary Yoder</p>
+      <p class="sms-note">Request reviewed and approved by Fasthold Inc.</p>
+      <p class="sms-in">Welcome Mary! You're approved. Your agenda comes each morning at 7am, the whole week on Mondays. If you don't get an "Added" reply, it wasn't saved. Text "how" for help. Msg&amp;data rates may apply. Reply STOP to opt out.</p>
     </div>
+
+    <p>Joining a group is a separate choice. The subscriber texts <span class="kw">join</span> and the group's code, and the group's leader must approve the request.</p>
+
+    <div class="callout">
+      <p><strong>Message frequency: up to 1 scheduled message per day</strong> (none on days with nothing scheduled), plus replies to messages you send. Message and data rates may apply. Reply <span class="kw">STOP</span> to opt out or <span class="kw">HELP</span> for help.</p>
+    </div>
+
+    <h2>Message frequency</h2>
+    <p>Up to one scheduled message per day (none on days with nothing scheduled), plus a reply to each message the subscriber sends, and occasional confirmations such as approval of a group request.</p>
+
+    <h2>Stopping and help</h2>
+    <p>Reply <span class="kw">STOP</span> to any message to stop all messages. Reply <span class="kw">START</span> to resume. Reply <span class="kw">HELP</span> for help, or contact us below.</p>
 
     <h2>Contact</h2>
     <div class="card">
